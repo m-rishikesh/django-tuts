@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block title %}FORMS{% endblock %}
+
+{% block content %}
+    {% for r in restro %}
+        <a href={{r.get_absolute_url}}>{{r.name}}</a>
+    {% endfor %}
+{% endblock %}
